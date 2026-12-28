@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using the results or the accompanying verification program."
+title: "Voisin's orbit filtration and coisotropic strata on intermediate Jacobian tenfolds"
+type: software
+version: "v1.0.0"
+date-released: "2026-12-28"
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: qianpeng@student.unimelb.edu.au
+contact:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+repository-code: "https://github.com/zxcipo753/voisin-orbit-filtration-coisotropic-strata-intermediate-jacobian-tenfolds"
+keywords:
+  - zero-cycles
+  - Voisin filtration
+  - intermediate Jacobians
+  - cubic fourfolds
+  - algebraically coisotropic subvarieties
+  - hyper-Kähler manifolds
+preferred-citation:
+  type: unpublished
+  title: "Voisin's orbit filtration and coisotropic strata on intermediate Jacobian tenfolds"
+  authors:
+    - family-names: Wu
+      given-names: Peiwei
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+    - family-names: Peng
+      given-names: Qian
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+      email: qianpeng@student.unimelb.edu.au
+  year: 2026
+  month: 12
+  version: "v1.0.0"
+  url: "https://github.com/zxcipo753/voisin-orbit-filtration-coisotropic-strata-intermediate-jacobian-tenfolds"
